@@ -36,7 +36,7 @@ A dynamic **real-time workspace management system** featuring admin control, sec
 
 ## Prerequisites
 
-* Node.js v14 or above
+* Node.js 
 * PostgreSQL installed
 * npm or yarn
 
